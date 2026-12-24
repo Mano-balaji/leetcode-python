@@ -13,6 +13,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mano-balaji/leetcode-python/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/Mano-balaji/leetcode-python/tree/master/0205-isomorphic-strings) |
 ## Binary Search
 |  |
 | ------- |
@@ -25,4 +26,8 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Mano-balaji/leetcode-python/tree/master/0977-squares-of-a-sorted-array) |
+## String
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/Mano-balaji/leetcode-python/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
