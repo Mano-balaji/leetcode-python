@@ -13,6 +13,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mano-balaji/leetcode-python/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Mano-balaji/leetcode-python/tree/master/0205-isomorphic-strings) |
 ## Binary Search
 |  |
@@ -21,6 +22,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mano-balaji/leetcode-python/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
@@ -30,4 +32,12 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Mano-balaji/leetcode-python/tree/master/0205-isomorphic-strings) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
