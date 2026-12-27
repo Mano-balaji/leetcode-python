@@ -8,6 +8,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 | ------- |
 | [0001-two-sum](https://github.com/Mano-balaji/leetcode-python/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Mano-balaji/leetcode-python/tree/master/0035-search-insert-position) |
+| [0566-reshape-the-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0566-reshape-the-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mano-balaji/leetcode-python/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -40,4 +41,12 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
+## Matrix
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0566-reshape-the-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
