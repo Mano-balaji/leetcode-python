@@ -37,6 +37,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/Mano-balaji/leetcode-python/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
