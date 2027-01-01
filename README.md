@@ -58,4 +58,8 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Mano-balaji/leetcode-python/tree/master/0643-maximum-average-subarray-i) |
+## Database
+|  |
+| ------- |
+| [1729-find-followers-count](https://github.com/Mano-balaji/leetcode-python/tree/master/1729-find-followers-count) |
 <!---LeetCode Topics End-->
