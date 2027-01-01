@@ -9,6 +9,7 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 | [0001-two-sum](https://github.com/Mano-balaji/leetcode-python/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Mano-balaji/leetcode-python/tree/master/0035-search-insert-position) |
 | [0566-reshape-the-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0566-reshape-the-matrix) |
+| [0643-maximum-average-subarray-i](https://github.com/Mano-balaji/leetcode-python/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mano-balaji/leetcode-python/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -53,4 +54,8 @@ A collection of my Python and SQL solutions to LeetCode problems, focused on dat
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Mano-balaji/leetcode-python/tree/master/0867-transpose-matrix) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Mano-balaji/leetcode-python/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
